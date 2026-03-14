@@ -1,0 +1,154 @@
+body{
+    background-color: grey;
+    overflow-x: hidden;
+}
+
+.hero-image{
+    background-image: url("img/hero-image.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bg-gri{
+    background-color: #262524;
+}
+
+.fs-7{
+    font-size: 12px;
+}
+
+.text-yesil{
+    color: #3B8426;
+}
+
+.border-yesil{
+    border: 2px solid #3B8426;
+}
+
+.bg-yesil{
+    background-color: #3B8426 !important;
+}
+
+.bg-koyu-gri{
+    background-color: #171615;
+}
+
+.border-kutu{
+    background-color: #171615;
+    padding: 4%;
+    border-top: 4px solid grey;
+    margin-top: -200px;
+}
+
+.img-yükseklik{
+    height: 120px;
+}
+
+.border-yesil{
+    border: 2px solid #3B8426;
+}
+
+.px-6{
+    padding-inline: 10%;
+}
+
+.oyna-btn{
+    background-color: #3B8426;
+    box-shadow: inset 0 -6px 0 #2A641C, inset 0 6px 0 #51A535;
+}
+
+.bg-tanitim-gri{
+    background-color: #3C3938 !important;
+}
+
+.bg-arkaplan-ozel{
+    background-color: rgba(0, 0, 0, 0.454);
+    cursor: pointer;
+    height: 70px;
+    overflow: hidden;
+    transition: 0.3s all ease;
+}
+
+.bg-arkaplan-ozel:hover{
+    height: 115px;
+}
+
+.border-indir{
+    border: 4px inset black;
+}
+
+.w-85{
+    width: 85%;
+}
+
+.haber-input:focus{
+    background-color: #171615 !important;
+    color: white !important;
+}
+
+.check{
+    transform: scale(1.5);
+    accent-color: green !important;
+}
+
+.fcb{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #3C3938;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s all ease;
+}
+
+.fcb:hover{
+    background-color: #0B63F7;
+    cursor: pointer;
+}
+
+.accordion{
+    --bs-accordion-border-width: 0px;
+}
+
+.accordion-button::after{
+    filter: invert(1);
+}
+
+.accordion-button:not(.collapsed){
+    background-color: #262524;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+.w-logo-75{
+    width: 75% !important;
+}
+
+@media screen and (max-width:610px){
+    .w-75{
+        width: 100% !important;
+    }
+
+    .w-logo-75{
+        width: 50% !important;
+    }
+
+    .footer-img-1{
+        width: 30% !important;
+    }
+
+    .footer-img-2{
+        width: 50% !important;
+    }
+}
+
+@media screen and (max-width:450px){
+    .navbar-logo-img{
+        width: 180px;
+    }
+}
